@@ -10,11 +10,11 @@ Versión Ubuntu
 ```
 Versión node
 ```
-18.19.0
+18.20.2
 ```
 Versión npm
 ```
-10.2.3
+10.5.0
 ```
 Para mantener siempre activo el servidor se usa [supervisorctl](http://supervisord.org/running.html).
 
