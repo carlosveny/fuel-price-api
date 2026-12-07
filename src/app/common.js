@@ -1,6 +1,6 @@
 const axios = require('axios')
 
-const FUEL_STATIONS_URL = 'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/'
+const FUEL_STATIONS_URL = 'https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/'
 
 module.exports = {
   getFuelStationsData() {
